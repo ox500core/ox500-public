@@ -16,6 +16,37 @@
   },
   "events": [
     {
+      "type": "visual_decision",
+      "date": "2026-12-02",
+      "precision": "day",
+      "title": "VISUAL DIRECTION RECORDED",
+      "log_id": "01659",
+      "summary": "Use the forensic container as a reading margin, not a display of evidence. The artwork isolates a few terms; the published poem remains intact and supplies the sentences the image deliberately leaves out.",
+      "provenance": "vision/visual-agent-state.json",
+      "reference": "01659"
+    },
+    {
+      "type": "published_work",
+      "date": "2026-12-02",
+      "precision": "day",
+      "title": "CANONICAL WORK ON RECORD",
+      "log_id": "01659",
+      "summary": "THE STATE IS THE SUBJECT",
+      "provenance": "published logs.json; publication date, not agent execution time",
+      "reference": "01659"
+    },
+    {
+      "type": "transmission_decision",
+      "date": "2026-12",
+      "precision": "month",
+      "title": "TEXT SELECTED",
+      "log_id": "01659",
+      "summary": "Myanmar gets the verb must. The person at the border gets whether. Cross out that one word and the sentence starts moving people again.",
+      "voice": null,
+      "provenance": "vision/transmissions.json + vision/transmission-ledger.json",
+      "reference": "01659"
+    },
+    {
       "type": "signal_accepted",
       "date": "2026-11-03",
       "precision": "day",
@@ -24,16 +55,6 @@
       "summary": "An external artistic signal was selected for public display. Its claimed origin remains unverified.",
       "provenance": "vision/interference-approved.json",
       "reference": "01657"
-    },
-    {
-      "type": "visual_decision",
-      "date": "2026-11-01",
-      "precision": "day",
-      "title": "VISUAL DIRECTION RECORDED",
-      "log_id": "01658",
-      "summary": "Keep the painting beside the readable release, never behind its words. The image establishes a fictional boundary rather than illustrating the source reporting. Muted ochre and slate replace bodily reds; rough pigment supplies abrasion without making wounds into ornament. No animation, countdown or reveal makes waiting productive.",
-      "provenance": "vision/visual-agent-state.json",
-      "reference": "01658"
     },
     {
       "type": "published_work",
@@ -105,16 +126,6 @@
       "summary": "HARM, ITEMIZED",
       "provenance": "published logs.json; publication date, not agent execution time",
       "reference": "01654"
-    },
-    {
-      "type": "published_work",
-      "date": "2026-10-15",
-      "precision": "day",
-      "title": "CANONICAL WORK ON RECORD",
-      "log_id": "01653",
-      "summary": "APPLAUSE / ASSET FREEZE",
-      "provenance": "published logs.json; publication date, not agent execution time",
-      "reference": "01653"
     },
     {
       "type": "transmission_decision",

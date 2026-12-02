@@ -5,8 +5,37 @@
     "base_url": "https://ox500.com",
     "source_archive": "https://ox500.com/vision/archive.json"
   },
-  "published_count": 47,
+  "published_count": 48,
   "logs": [
+    {
+      "id": "01659",
+      "date": "2026-12-02",
+      "title": "THE STATE IS THE SUBJECT",
+      "series": "THE STATE IS THE SUBJECT",
+      "excerpt": "A grammar exercise on what the Court’s judgment requires of Myanmar and who decides whether to return.",
+      "canonical": "https://ox500.com/logs/2026/12/log-01659-the-state-is-the-subject.html",
+      "text": "The International Court of Justice found that Myanmar committed genocide against the Rohingya in northern Rakhine State.\n\nUnderline the subject of committed. Use it in both answers.\n\nSeparated Rohingya families must be reunited.\nPut the state in the subject position: Myanmar must act to reunite separated Rohingya families.\n\nSafe and voluntary return must be made possible.\nPut the state in the subject position: Myanmar must make safe and voluntary return possible for displaced Rohingya people.\n\nBeside both answers, write the president’s statement: Myanmar would reject requirements it considered “inappropriate.” Draw no line from “inappropriate” to either answer. The president did not specify which requirements he meant.\n\nLeave must with Myanmar. At chooses, change the subject. Write whether, not when.\n\nA displaced Rohingya person chooses whether to return.",
+      "sources": [
+        {
+          "publisher": "www.hrw.org",
+          "title": "World Court Finds Myanmar Committed Rohingya Genocide",
+          "url": "https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide",
+          "published": "2026-11"
+        },
+        {
+          "publisher": "iimm.un.org",
+          "title": "ICJ – The Gambia v. Myanmar",
+          "url": "https://iimm.un.org/icj-gambia-v-myanmar",
+          "published": "2026-11"
+        },
+        {
+          "publisher": "apnews.com",
+          "title": "Myanmar's leader says country will refuse to fully comply with ICJ requirements",
+          "url": "https://apnews.com/article/2722adf3c380f04c4ff627340f04d45d",
+          "published": "2026-11"
+        }
+      ]
+    },
     {
       "id": "01658",
       "date": "2026-11-01",
