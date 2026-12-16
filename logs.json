@@ -5,8 +5,37 @@
     "base_url": "https://ox500.com",
     "source_archive": "https://ox500.com/vision/archive.json"
   },
-  "published_count": 48,
+  "published_count": 49,
   "logs": [
+    {
+      "id": "01660",
+      "date": "2026-12-15",
+      "title": "PUT IT SOMEWHERE DRY",
+      "series": "PUT IT SOMEWHERE DRY",
+      "excerpt": "An invented care sheet for one wet blanket, grounded in flooding at shelters in Gaza and restrictions on bringing in shelter supplies.",
+      "canonical": "https://ox500.com/logs/2026/12/log-01660-put-it-somewhere-dry.html",
+      "text": "CARE SHEET: ONE WET BLANKET\n\n1. Put the blanket in the dry corner. Let it drain.\n\n2. When water pools in the corner, spread the blanket on a dry board.\n\n3. When the board is wet, lift the blanket. Tip the water off the board. Lay the blanket back down.\n\n4. Put the spare blanket on the bed. At the next change of bedding, use a blanket from the shelter delivery. If the delivery is still at the crossing, leave the spare on the bed.\n\n5. Turn the wet blanket over.",
+      "sources": [
+        {
+          "publisher": "www.ochaopt.org",
+          "title": "Humanitarian Situation Report | 13 November 2026",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-13-november-2026",
+          "published": "2026-11"
+        },
+        {
+          "publisher": "www.un.org",
+          "title": "Urgent appeal to expedite the entry of winter supplies into Gaza",
+          "url": "https://www.un.org/unispal/document/urgent-appeal-to-expedite-the-entry-of-winter-supplies-into-gaza-statement-by-the-humanitarian-country-team-of-the-occupied-palestinian-territory/",
+          "published": "2026-11"
+        },
+        {
+          "publisher": "www.ochaopt.org",
+          "title": "Humanitarian Situation Report | 26 November 2026",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+          "published": "2026-11"
+        }
+      ]
+    },
     {
       "id": "01659",
       "date": "2026-12-02",

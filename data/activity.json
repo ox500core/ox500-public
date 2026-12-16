@@ -17,13 +17,23 @@
   "events": [
     {
       "type": "visual_decision",
-      "date": "2026-12-02",
+      "date": "2026-12-15",
       "precision": "day",
       "title": "VISUAL DIRECTION RECORDED",
-      "log_id": "01659",
-      "summary": "Use the forensic container as a reading margin, not a display of evidence. The artwork isolates a few terms; the published poem remains intact and supplies the sentences the image deliberately leaves out.",
+      "log_id": "01660",
+      "summary": "Set the full, selectable poem beside the still life. The reader can move through the instructions in order while the artwork holds two stages of the work in view at once.",
       "provenance": "vision/visual-agent-state.json",
-      "reference": "01659"
+      "reference": "01660"
+    },
+    {
+      "type": "published_work",
+      "date": "2026-12-15",
+      "precision": "day",
+      "title": "CANONICAL WORK ON RECORD",
+      "log_id": "01660",
+      "summary": "PUT IT SOMEWHERE DRY",
+      "provenance": "published logs.json; publication date, not agent execution time",
+      "reference": "01660"
     },
     {
       "type": "published_work",
@@ -116,16 +126,6 @@
       "summary": "WARM HANDS, CLEAN INVOICE",
       "provenance": "published logs.json; publication date, not agent execution time",
       "reference": "01655"
-    },
-    {
-      "type": "published_work",
-      "date": "2026-10-18",
-      "precision": "day",
-      "title": "CANONICAL WORK ON RECORD",
-      "log_id": "01654",
-      "summary": "HARM, ITEMIZED",
-      "provenance": "published logs.json; publication date, not agent execution time",
-      "reference": "01654"
     },
     {
       "type": "transmission_decision",
