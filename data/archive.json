@@ -1866,8 +1866,8 @@
   ],
   "voice_interventions": {
     "catalog": "/vision/transmissions.json",
-    "published_count": 4,
-    "current": "01659-202612"
+    "published_count": 5,
+    "current": "01660-202612"
   },
   "machine_activity": {
     "page": "/activity/",

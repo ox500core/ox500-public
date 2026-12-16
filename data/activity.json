@@ -57,6 +57,17 @@
       "reference": "01659"
     },
     {
+      "type": "transmission_decision",
+      "date": "2026-12",
+      "precision": "month",
+      "title": "TEXT SELECTED",
+      "log_id": "01660",
+      "summary": "The board can be tipped. The blanket can be turned. At the crossing, someone can let the dry blankets through. That is the only instruction missing from the care sheet.",
+      "voice": null,
+      "provenance": "vision/transmissions.json + vision/transmission-ledger.json",
+      "reference": "01660"
+    },
+    {
       "type": "signal_accepted",
       "date": "2026-11-03",
       "precision": "day",
